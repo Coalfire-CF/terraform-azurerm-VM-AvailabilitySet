@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.1](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/compare/v0.2.0...v0.2.1) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#145](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/issues/145)) ([bc2f4fe](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/commit/bc2f4fe6f329440fec63c41e86005315d39f0c39))
+* **deps:** bump the org-actions group with 7 updates ([#146](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/issues/146)) ([3d02edf](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/commit/3d02edf80f41a57c6d906a4e1772f580c64dc4d1))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/issues/375)) ([#141](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/issues/141)) ([de6867f](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/commit/de6867f266fc4b91f0ae24b0e3f7f40a68cf620a))
+
 ## [0.2.0](https://github.com/Coalfire-CF/terraform-azurerm-VM-AvailabilitySet/compare/v0.1.3...v0.2.0) (2026-10-21)
 
 
